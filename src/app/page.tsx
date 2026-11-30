@@ -2,6 +2,7 @@ import Link from 'next/link';
 import LivingBalanceRing from '@/components/LivingBalanceRing';
 import HeroPortalCards from '@/components/HeroPortalCards';
 import SuccessPartners from '@/components/SuccessPartners';
+import AwarenessStory from '@/components/AwarenessStory';
 import {
   Activity,
   ShieldCheck,
@@ -12,7 +13,7 @@ import {
 
 export default function HomePage() {
   return (
-    <div className="relative min-h-screen bg-ambient-mesh overflow-hidden pb-16">
+    <div className="relative min-h-screen bg-ambient-mesh overflow-clip pb-16">
       {/* Background Decorative Rings */}
       <div className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 h-[750px] w-[750px] rounded-full bg-hero-glow opacity-80 blur-3xl" />
 
@@ -86,6 +87,7 @@ export default function HomePage() {
       </section>
 
       {/* The 3 Core Animated Portal Cards */}
+      <AwarenessStory />
       <HeroPortalCards />
 
       {/* Call to action section */}
